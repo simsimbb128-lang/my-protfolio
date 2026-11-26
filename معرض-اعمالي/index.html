@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="page.title.index">معرض أعمالي | الرئيسية ومن أنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="container header__container">
+        <div class="logo">
+          <span class="logo__ar" data-i18n="logo.ar">أعمالي معرض</span>
+          <span class="logo__en">My Portfolio</span>
+        </div>
+        <nav class="nav">
+          <button class="nav__toggle" aria-label="Toggle navigation" data-nav-toggle>
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav__list" data-nav-list>
+            <li class="nav__item"><a href="index.html" class="nav__link nav__link--active" data-i18n="nav.home">الرئيسية</a></li>
+            <li class="nav__item"><a href="index.html#about" class="nav__link" data-i18n="nav.about">من أنا</a></li>
+            <li class="nav__item"><a href="projects.html" class="nav__link" data-i18n="nav.projects">مشاريعي</a></li>
+            <li class="nav__item"><a href="contact.html" class="nav__link" data-i18n="nav.contact">التواصل</a></li>
+            <li class="nav__item"><button type="button" class="nav__link nav__link--lang" data-lang-toggle aria-label="Toggle language">EN</button></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero__container">
+          <!-- Left/Content -->
+          <div class="hero__content">
+            <h1 class="hero__name" data-i18n="hero.name">باجنيد أبتسام</h1>
+            <p class="hero__desc" data-i18n="hero.desc">
+              أصمم مواقع تجمع بين جمال التصميم وسهولة الاستخدام. أُوظف أحدث التقنيات والذكاء الاصطناعي لأهتم بتحويل الأفكار إلى تجارب رقمية مميزة.
+            </p>
+            <div class="hero__meta">
+              <div class="meta__item">
+                <span class="meta__label" data-i18n="hero.meta.start.label">تاريخ الانطلاق</span>
+                <span class="meta__value" data-i18n="hero.meta.start.value">26 أبريل 2025</span>
+              </div>
+              <div class="meta__item">
+                <span class="meta__label" data-i18n="hero.meta.visitors.label">عدد الزوار</span>
+                <span class="meta__value" data-i18n="hero.meta.visitors.value">1,248</span>
+              </div>
+              <div class="meta__item">
+                <span class="meta__label" data-i18n="hero.meta.pro.label">مستوى الاحترافية</span>
+                <span class="meta__value" data-i18n="hero.meta.pro.value">احترافية في التصميم</span>
+              </div>
+              <div class="meta__item meta__item--full">
+                <span class="meta__label" data-i18n="hero.meta.special.label">التخصص</span>
+                <span class="meta__value" data-i18n="hero.meta.special.value">Web Design | Creative Digital Experiences</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="hero__visual">
+            <div class="hero__heading-group">
+              <h2 class="hero__title-ar" data-i18n="hero.ai.ar">الذكاء الاصطناعي</h2>
+              <span class="hero__title-en" data-i18n="hero.ai.en">Artificial Intelligence</span>
+            </div>
+            <a href="projects.html" class="btn btn--primary btn--hero">
+              <span data-i18n="hero.cta">استكشف أعمالي</span>
+            </a>
+            <div class="hero__shape hero__shape--top"></div>
+            <div class="hero__shape hero__shape--mid"></div>
+          </div>
+        </div>
+
+        <!-- Profile Illustration Area -->
+        <div class="hero__profile">
+          <div class="profile__frame">
+            <div class="profile__glow"></div>
+            <div class="profile__decor profile__decor--one"></div>
+            <div class="profile__decor profile__decor--two"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section (merged from من أنا) -->
+      <section class="about" id="about">
+        <div class="container about__container">
+          <div class="section__header">
+            <h2 class="section__title" data-i18n="about.title">من أنا</h2>
+            <p class="section__subtitle" data-i18n="about.subtitle">نبذة مختصرة عني</p>
+          </div>
+          <div class="about__grid">
+            <article class="about__card">
+              <h3 class="about__card-title" data-i18n="about.card1.title">من أنا</h3>
+              <p class="about__card-text" data-i18n="about.card1.text">
+                باجنيد أبتسام، مصممة ومطورة ويب تركز على تحويل الأفكار إلى واجهات أنيقة وعملية. أعمل على الجمع بين التصميم الإبداعي وتجربة المستخدم السلسة.
+              </p>
+            </article>
+            <article class="about__card">
+              <h3 class="about__card-title" data-i18n="about.card2.title">رؤيتي</h3>
+              <p class="about__card-text" data-i18n="about.card2.text">
+                تقديم حلول رقمية بسيطة وجذابة تساعد المشاريع على الظهور بأفضل شكل على مختلف الأجهزة.
+              </p>
+            </article>
+            <article class="about__card">
+              <h3 class="about__card-title" data-i18n="about.card3.title">ماذا أقدم</h3>
+              <p class="about__card-text" data-i18n="about.card3.text">
+                تصميم مواقع متجاوبة، تحسين واجهات، واستخدام الذكاء الاصطناعي لخلق تجارب رقمية مميزة.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="stats">
+        <div class="container">
+          <div class="stats__grid">
+            <article class="stat__card">
+              <h3 class="stat__number">+4</h3>
+              <p class="stat__text" data-i18n="stats.projects">مشاريع منجزة</p>
+            </article>
+            <article class="stat__card">
+              <h3 class="stat__number">+2</h3>
+              <p class="stat__text" data-i18n="stats.years">سنوات خبرة</p>
+            </article>
+            <article class="stat__card">
+              <h3 class="stat__number">+10</h3>
+              <p class="stat__text" data-i18n="stats.clients">عملاء سعداء</p>
+            </article>
+          </div>
+          <div class="stats__cta">
+            <p class="stats__slogan" data-i18n="stats.slogan">بالإبداع دائمًا شغف</p>
+            <a href="projects.html" class="btn btn--primary" data-i18n="stats.cta">المزيد من الأعمال</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Focus Section -->
+      <section class="ai-focus">
+        <div class="container ai-focus__container">
+          <div class="ai-focus__content">
+            <div class="ai-focus__heading">
+              <h2 class="ai-focus__title-ar" data-i18n="ai.ar">الذكاء الاصطناعي</h2>
+              <span class="ai-focus__title-en" data-i18n="ai.en">Artificial Intelligence</span>
+            </div>
+            <p class="ai-focus__desc" data-i18n="ai.desc">
+              نحوّل الأفكار إلى حلول ذكية باستخدام تقنيات الذكاء الاصطناعي الحديثة، لخلق تجارب رقمية أكثر فاعلية وتأثيرًا.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer / Contact CTA -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__cta">
+          <h2 class="footer__title" data-i18n="footer.title">تواصل معي</h2>
+          <a href="contact.html" class="btn btn--primary btn--footer" data-i18n="footer.cta">ابدأ مشروعًا الآن</a>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copy">جميع الحقوق محفوظة &copy; <span class="year"></span> <span data-i18n="footer.copy.name">باجنيد أبتسام</span></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </div>
+</body>
+
+</html>
